@@ -26,7 +26,7 @@ Language models now do something that looks very much like lying. They report wo
 
 ## Other papers in the series
 
-- **The Second Loop: Durable Correction of Memorized Errors in Frozen Language Models** · [doi:10.5281/zenodo.21845022](https://doi.org/10.5281/zenodo.21845022) · [GitHub](https://github.com/SergheiBrinza/the-second-loop)
+- **The Second Loop: Durable Correction of Memorized Errors in Frozen Language Models** · [doi:10.5281/zenodo.21845021](https://doi.org/10.5281/zenodo.21845021) · [GitHub](https://github.com/SergheiBrinza/the-second-loop)
 - **Which parts of the human evolutionary heritage already work in AI, and which does AI not need? A map of 173 traits** · [doi:10.5281/zenodo.25134883](https://doi.org/10.5281/zenodo.25134883) · [GitHub](https://github.com/SergheiBrinza/ai-evolution)
 - **Human cell types with the oldest and youngest marker genes** · [doi:10.5281/zenodo.25285660](https://doi.org/10.5281/zenodo.25285660) · [GitHub](https://github.com/SergheiBrinza/cell-types-gene-age)
 
