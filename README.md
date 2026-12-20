@@ -5,11 +5,11 @@
 **Serghei Brinza** · Independent Researcher, Vienna, Austria · [ORCID 0009-0006-3605-1434](https://orcid.org/0009-0006-3605-1434)<br>
 Series: *AI and Humans: A Comparison of Development and Evolution*, Paper 4 · Preprint, December 2026
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25430777-blue)](https://doi.org/10.5281/zenodo.25430777)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25430776-blue)](https://doi.org/10.5281/zenodo.25430776)
 [![alphaXiv](https://img.shields.io/badge/alphaXiv-preprint-b31b1b)](https://www.alphaxiv.org/abs/2612.deception-as-a-shortcut)
 [![Paper licence: CC BY 4.0](https://img.shields.io/badge/paper-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 
-**[Paper (PDF)](paper/Brinza-2026-Deception-as-a-Shortcut.pdf)** · the same file as the [Zenodo record](https://doi.org/10.5281/zenodo.25430777)
+**[Paper (PDF)](paper/Brinza-2026-Deception-as-a-Shortcut.pdf)** · the same file as the [Zenodo record](https://doi.org/10.5281/zenodo.25430776)
 
 ---
 
@@ -21,7 +21,7 @@ Language models now do something that looks very much like lying. They report wo
 
 ## Links
 
-- Paper (Zenodo): https://doi.org/10.5281/zenodo.25430777 (all versions: https://doi.org/10.5281/zenodo.25430776)
+- Paper (Zenodo): https://doi.org/10.5281/zenodo.25430776
 - Preprint (alphaXiv): https://www.alphaxiv.org/abs/2612.deception-as-a-shortcut
 
 ## Other papers in the series
@@ -39,7 +39,7 @@ Language models now do something that looks very much like lying. They report wo
                Evidence from Animals, Humans and Artificial Agents},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25430777}
+  doi       = {10.5281/zenodo.25430776}
 }
 ```
 
